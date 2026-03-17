@@ -1,0 +1,2 @@
+strategy,workers,round_robin_quantum,contention_factor,total_tasks,completed_tasks,makespan,throughput,average_completion_time,average_wait_time,scheduler_latency_ns,dispatch_count,cycle_detection_count
+priority,4,5,0.1500,7,7,25,0.2800,13.4286,9.2857,30300,7,7

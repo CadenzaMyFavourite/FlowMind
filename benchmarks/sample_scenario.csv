@@ -1,0 +1,8 @@
+id,arrival_time,total_runtime,priority,dependencies
+ingest,0,5,9,
+parse,0,3,6,ingest
+transform_a,1,7,5,parse
+transform_b,1,4,8,parse
+aggregate,3,6,10,transform_a;transform_b
+report,6,2,7,aggregate
+cleanup,7,1,4,report
